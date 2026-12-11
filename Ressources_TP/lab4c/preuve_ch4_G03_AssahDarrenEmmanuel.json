@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "chapitre": 4,
+  "equipe": "G03",
+  "membre": "Assah Darren Emmanuel",
+  "date_utc": "2026-12-11T14:57:09+00:00",
+  "parametres": {
+    "timeout_s": 3,
+    "delai_serveur_s": 4,
+    "montant": 2000
+  },
+  "parametres_chapitre": {
+    "graine_raft": 497,
+    "noeuds": 3,
+    "graine_trace": 929334
+  },
+  "mesures": {
+    "election_1er_leader_ms": 204,
+    "reelection_ms": 180,
+    "chaos_elections": 23,
+    "chaos_commandes_validees": 56,
+    "duree_s": 0.05
+  },
+  "resultats": {
+    "lamport_ok": true,
+    "vecteurs_ok": true,
+    "verrou_bail_ok": true,
+    "cloture_ok": true,
+    "raft_election_ok": true,
+    "raft_panne_leader_ok": true,
+    "raft_partition_ok": true,
+    "raft_sans_quorum_ok": true,
+    "raft_chaos_ok": true
+  },
+  "git": {
+    "commits": "24",
+    "auteur": "Assah11"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "aadbfea782"
+  },
+  "empreinte": "fb2c778bc331b1cd4e3d0eeaf82e8313aa509ac0d77bfde93c3202ec80db6870"
+}
