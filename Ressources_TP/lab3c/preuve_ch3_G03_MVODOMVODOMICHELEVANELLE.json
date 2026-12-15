@@ -1,13 +1,13 @@
 {
   "version": 1,
   "chapitre": 3,
-  "equipe": "G03",
+  "equipe": "G07",
   "membre": "MVODO MVODO MICHELE VANELLE",
-  "date_utc": "2026-12-15T17:54:57+00:00",
+  "date_utc": "2026-12-15T17:49:44+00:00",
   "parametres": {
     "timeout_s": 3,
     "delai_serveur_s": 4,
-    "montant": 2000
+    "montant": 7000
   },
   "parametres_chapitre": {
     "echecs_avant_succes": 2,
@@ -15,8 +15,8 @@
     "messages": 2
   },
   "mesures": {
-    "duree_consommation_s": 6.2,
-    "latence_publication_ms_moy": 1.846
+    "duree_consommation_s": 6.22,
+    "latence_publication_ms_moy": 2.193
   },
   "resultats": {
     "redistribution_ok": true,
@@ -37,5 +37,5 @@
     "systeme": "Linux",
     "hote": "647afbf974"
   },
-  "empreinte": "4ad2fa4a678838ab549f17c535e1166ace10a1840f29bc0c257eee634ce0845f"
+  "empreinte": "e9eeebb40682574f87c1738c134a09dd4060ed7679ee3fcf224db2fdb0439c9f"
 }
