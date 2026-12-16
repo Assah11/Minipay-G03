@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "G03",
+  "membre": "MATJE_MBOUMA_PIERRE_LOTTI",
+  "date_utc": "2026-12-16T04:34:30+00:00",
+  "parametres": {
+    "timeout_s": 3,
+    "delai_serveur_s": 4,
+    "montant": 2000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 2,
+    "seuil_disjoncteur": 2,
+    "messages": 2
+  },
+  "mesures": {
+    "duree_consommation_s": 6.2,
+    "latence_publication_ms_moy": 2.071
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "30",
+    "auteur": "PiLo03"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "117a718140"
+  },
+  "empreinte": "ec49ebb3ebe73f66260d7ae56f8e683c0254806472bc002f2758b999d7132e83"
+}
