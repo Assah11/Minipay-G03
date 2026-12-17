@@ -1,4 +1,4 @@
-```python
+
 #!/usr/bin/env python3
 """Compare trois clients face à un service instable : naïf, avec réessais, avec réessais + disjoncteur.
 Usage : python3 client_resilient.py [URL] [N]    (service_instable.py doit tourner)"""

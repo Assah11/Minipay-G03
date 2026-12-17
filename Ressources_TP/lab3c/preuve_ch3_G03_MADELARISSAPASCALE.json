@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "G03",
+  "membre": "MADE LARISSA PASCALE",
+  "date_utc": "2026-12-15T21:36:07+00:00",
+  "parametres": {
+    "timeout_s": 3,
+    "delai_serveur_s": 4,
+    "montant": 2000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 2,
+    "seuil_disjoncteur": 2,
+    "messages": 2
+  },
+  "mesures": {
+    "duree_consommation_s": 6.24,
+    "latence_publication_ms_moy": 1.946
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "29",
+    "auteur": "madepascale7"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "4175386324"
+  },
+  "empreinte": "dc691686cde86bfab337792ef790067251d97af021dfa5aee2c9b143a33c751d"
+}
